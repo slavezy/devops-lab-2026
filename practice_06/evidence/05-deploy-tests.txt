@@ -1,0 +1,42 @@
+1. dry run from scripts directory
+sending incremental file list
+
+sent 102 bytes  received 12 bytes  32.57 bytes/sec
+total size is 549  speedup is 4.82 (DRY RUN)
+EXIT_CODE=0
+
+2. committed change
+sending incremental file list
+index.html
+
+sent 439 bytes  received 41 bytes  320.00 bytes/sec
+total size is 582  speedup is 1.21
+Deployed 47fb53e
+EXIT_CODE=0
+
+3. dirty worktree
+Commit changes before deploying
+EXIT_CODE=1
+
+4. nginx unavailable
+sending incremental file list
+index.html
+
+sent 143 bytes  received 41 bytes  122.67 bytes/sec
+total size is 582  speedup is 3.16
+curl: (7) Failed to connect to devops.local port 443 after 2022 ms: Could not connect to server
+HTTPS verification failed
+EXIT_CODE=1
+
+5. committed missing index
+Missing site/index.html
+EXIT_CODE=1
+
+6. restored successful deployment
+sending incremental file list
+./
+
+sent 108 bytes  received 19 bytes  84.67 bytes/sec
+total size is 582  speedup is 4.58
+Deployed 49318cf
+EXIT_CODE=0
