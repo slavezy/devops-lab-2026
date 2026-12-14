@@ -1,4 +1,5 @@
-*.sh text eol=lf
-*.py text eol=lf
-*.yml text eol=lf
-*.conf text eol=lf
+scripts/*.sh text eol=lf
+app/*.py text eol=lf
+app/*.yml text eol=lf
+config/** text eol=lf
+site/*.html text eol=lf

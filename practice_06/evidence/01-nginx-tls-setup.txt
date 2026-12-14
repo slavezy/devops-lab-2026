@@ -1,0 +1,196 @@
+Hit:1 http://security.ubuntu.com/ubuntu noble-security InRelease
+Hit:2 http://bg.archive.ubuntu.com/ubuntu noble InRelease
+Hit:3 http://bg.archive.ubuntu.com/ubuntu noble-updates InRelease
+Hit:4 http://bg.archive.ubuntu.com/ubuntu noble-backports InRelease
+Reading package lists...
+Reading package lists...
+Building dependency tree...
+Reading state information...
+rsync is already the newest version (3.2.8-0ubuntu0.24.04.1).
+rsync set to manually installed.
+ufw is already the newest version (0.36.2-6).
+ufw set to manually installed.
+The following additional packages will be installed:
+  nginx-common
+Suggested packages:
+  fcgiwrap nginx-doc ssl-cert
+The following NEW packages will be installed:
+  dnsutils nginx nginx-common
+0 upgraded, 3 newly installed, 0 to remove and 1 not upgraded.
+Need to get 575 kB of archives.
+After this operation, 1,639 kB of additional disk space will be used.
+Get:1 http://security.ubuntu.com/ubuntu noble-security/main amd64 nginx-common all 1.24.0-2ubuntu7.21 [46.0 kB]
+Get:2 http://security.ubuntu.com/ubuntu noble-security/main amd64 nginx amd64 1.24.0-2ubuntu7.21 [525 kB]
+Get:3 http://bg.archive.ubuntu.com/ubuntu noble-updates/universe amd64 dnsutils all 1:9.18.39-0ubuntu0.24.04.9 [3,684 B]
+Preconfiguring packages ...
+Fetched 575 kB in 1s (684 kB/s)
+Selecting previously unselected package dnsutils.
+(Reading database ... (Reading database ... 5%(Reading database ... 10%(Reading database ... 15%(Reading database ... 20%(Reading database ... 25%(Reading database ... 30%(Reading database ... 35%(Reading database ... 40%(Reading database ... 45%(Reading database ... 50%(Reading database ... 55%(Reading database ... 60%(Reading database ... 65%(Reading database ... 70%(Reading database ... 75%(Reading database ... 80%(Reading database ... 85%(Reading database ... 90%(Reading database ... 95%(Reading database ... 100%(Reading database ... 88452 files and directories currently installed.)
+Preparing to unpack .../dnsutils_1%3a9.18.39-0ubuntu0.24.04.9_all.deb ...
+Unpacking dnsutils (1:9.18.39-0ubuntu0.24.04.9) ...
+Selecting previously unselected package nginx-common.
+Preparing to unpack .../nginx-common_1.24.0-2ubuntu7.21_all.deb ...
+Unpacking nginx-common (1.24.0-2ubuntu7.21) ...
+Selecting previously unselected package nginx.
+Preparing to unpack .../nginx_1.24.0-2ubuntu7.21_amd64.deb ...
+Unpacking nginx (1.24.0-2ubuntu7.21) ...
+Setting up nginx-common (1.24.0-2ubuntu7.21) ...
+Created symlink /etc/systemd/system/multi-user.target.wants/nginx.service → /usr/lib/systemd/system/nginx.service.
+Setting up dnsutils (1:9.18.39-0ubuntu0.24.04.9) ...
+Setting up nginx (1.24.0-2ubuntu7.21) ...
+ * Upgrading binary nginx
+   ...done.
+Processing triggers for man-db (2.12.0-4build2) ...
+Processing triggers for ufw (0.36.2-6) ...
+
+$ ps -o user,pid,ppid,cmd -C nginx
+USER         PID    PPID CMD
+root        2804       1 nginx: master process /usr/sbin/nginx -g daemon on; master_process on;
+www-data    2807    2804 nginx: worker process
+www-data    2808    2804 nginx: worker process
+LISTEN 0      511          0.0.0.0:80        0.0.0.0:*    users:(("nginx",pid=2808,fd=5),("nginx",pid=2807,fd=5),("nginx",pid=2804,fd=5))
+LISTEN 0      511             [::]:80           [::]:*    users:(("nginx",pid=2808,fd=6),("nginx",pid=2807,fd=6),("nginx",pid=2804,fd=6))
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Mon, 14 Dec 2026 05:44:22 GMT
+Content-Type: text/html
+Content-Length: 615
+Last-Modified: Mon, 14 Dec 2026 05:44:10 GMT
+Connection: keep-alive
+ETag: "6b1f822a-267"
+Accept-Ranges: bytes
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 35em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to nginx!</h1>
+<p>If you see this page, the nginx web server is successfully installed and
+working. Further configuration is required.</p>
+
+<p>For online documentation and support please refer to
+<a href="http://nginx.org/">nginx.org</a>.<br/>
+Commercial support is available at
+<a href="http://nginx.com/">nginx.com</a>.</p>
+
+<p><em>Thank you for using nginx.</em></p>
+</body>
+</html>
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Mon, 14 Dec 2026 05:44:22 GMT
+Content-Type: text/html
+Content-Length: 615
+Last-Modified: Mon, 14 Dec 2026 05:44:10 GMT
+Connection: keep-alive
+ETag: "6b1f822a-267"
+Accept-Ranges: bytes
+
+
+$ curl unknown Host after disabling default
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Mon, 14 Dec 2026 05:44:22 GMT
+Content-Type: text/html
+Content-Length: 615
+Last-Modified: Mon, 14 Dec 2026 05:44:10 GMT
+Connection: keep-alive
+ETag: "6b1f822a-267"
+Accept-Ranges: bytes
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>Welcome to nginx!</title>
+<style>
+html { color-scheme: light dark; }
+body { width: 35em; margin: 0 auto;
+font-family: Tahoma, Verdana, Arial, sans-serif; }
+</style>
+</head>
+<body>
+<h1>Welcome to nginx!</h1>
+<p>If you see this page, the nginx web server is successfully installed and
+working. Further configuration is required.</p>
+
+<p>For online documentation and support please refer to
+<a href="http://nginx.org/">nginx.org</a>.<br/>
+Commercial support is available at
+<a href="http://nginx.com/">nginx.com</a>.</p>
+
+<p><em>Thank you for using nginx.</em></p>
+</body>
+</html>
+root root 600 /etc/ssl/private/devops.key
+root root 644 /etc/ssl/certs/devops.crt
+www-data cannot read private key
+www-data can read certificate
+subject=CN = devops.local
+issuer=CN = devops.local
+notBefore=Dec 14 05:44:23 2026 GMT
+notAfter=Dec 14 05:44:23 2027 GMT
+X509v3 Subject Alternative Name: 
+    DNS:devops.local
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Mon, 14 Dec 2026 05:44:23 GMT
+Content-Type: text/html
+Content-Length: 35
+Last-Modified: Mon, 14 Dec 2026 05:44:22 GMT
+Connection: keep-alive
+ETag: "6b1f8236-23"
+Accept-Ranges: bytes
+
+Untrusted certificate curl exit=60
+HTTP/1.1 200 OK
+Server: nginx/1.24.0 (Ubuntu)
+Date: Mon, 14 Dec 2026 05:44:23 GMT
+Content-Type: text/html
+Content-Length: 35
+Last-Modified: Mon, 14 Dec 2026 05:44:22 GMT
+Connection: keep-alive
+ETag: "6b1f8236-23"
+Accept-Ranges: bytes
+
+
+Running kernel seems to be up-to-date.
+
+No services need to be restarted.
+
+No containers need to be restarted.
+
+No user sessions are running outdated binaries.
+
+No VM guests are running outdated hypervisor (qemu) binaries on this host.
+Synchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable nginx
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    35    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+curl: (60) SSL certificate problem: self-signed certificate
+More details here: https://curl.se/docs/sslcerts.html
+
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0  0    35    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0
+
+EXIT_CODE=0
