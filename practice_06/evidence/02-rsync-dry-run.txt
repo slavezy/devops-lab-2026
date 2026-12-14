@@ -1,0 +1,9 @@
+sending incremental file list
+./
+404.html
+index.html
+
+sent 110 bytes  received 25 bytes  270.00 bytes/sec
+total size is 516  speedup is 3.82 (DRY RUN)
+
+EXIT_CODE=0
