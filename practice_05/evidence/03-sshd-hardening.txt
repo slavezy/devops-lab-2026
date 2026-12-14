@@ -1,0 +1,17 @@
+port 2222
+maxauthtries 3
+permitrootlogin no
+pubkeyauthentication yes
+passwordauthentication no
+allowusers devops
+LISTEN 0      128          0.0.0.0:2222      0.0.0.0:*    users:(("sshd",pid=1587,fd=3))           
+LISTEN 0      128             [::]:2222         [::]:*    users:(("sshd",pid=1587,fd=4))           
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+Removed "/etc/systemd/system/sockets.target.wants/ssh.socket".
+Removed "/etc/systemd/system/ssh.service.requires/ssh.socket".
+Synchronizing state of ssh.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable ssh
+Created symlink /etc/systemd/system/sshd.service → /usr/lib/systemd/system/ssh.service.
+Created symlink /etc/systemd/system/multi-user.target.wants/ssh.service → /usr/lib/systemd/system/ssh.service.
+
+EXIT_CODE=0

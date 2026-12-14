@@ -1,0 +1,6 @@
+root []
+root@127.0.0.1: Permission denied (publickey).
+EXIT_CODE=255
+devops ['-o', 'PubkeyAuthentication=no']
+devops@127.0.0.1: Permission denied (publickey).
+EXIT_CODE=255

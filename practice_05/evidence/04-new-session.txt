@@ -1,0 +1,4 @@
+new-key-session-ok
+uid=1001(devops) gid=1001(devops) groups=1001(devops),27(sudo)
+
+EXIT_CODE=0
