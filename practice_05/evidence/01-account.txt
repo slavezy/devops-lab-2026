@@ -1,0 +1,6 @@
+uid=1001(devops) gid=1001(devops) groups=1001(devops),27(sudo)
+drwx------ 2 devops devops 4096 Dec 14 08:42 /home/devops/.ssh
+-rw------- 1 devops devops 99 Dec 14 08:42 /home/devops/.ssh/authorized_keys
+256 SHA256:oTIrZKUhtn2AhfuGNM1aqYSAvlNotZJlrdHk6E8RkxE root@devops-vm (ED25519)
+
+EXIT_CODE=0

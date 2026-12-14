@@ -1,0 +1,78 @@
+
+Audit: devops-vm, 2026-12-14 08:48
+[1] SSH
+  [OK] Root login disabled
+  [OK] Password authentication disabled
+  [OK] SSH port is not 22
+  [OK] MaxAuthTries
+[2] Firewall
+  [OK] UFW active
+  [OK] Incoming policy deny
+[3] Accounts
+    student (uid=1000)
+    devops (uid=1001)
+[4] Nginx and TLS
+  [OK] Nginx active
+  [OK] Nginx configuration valid
+  [OK] Site enabled
+  [OK] No world-writable site files
+  [OK] Private key permissions
+  [OK] Certificate valid for 30 days
+Passed: 12; failed: 0
+AUDIT_BASELINE_EXIT=0
+Audit: devops-vm, 2026-12-14 08:48
+[1] SSH
+  [OK] Root login disabled
+  [OK] Password authentication disabled
+  [OK] SSH port is not 22
+  [FAIL] MaxAuthTries (expected '3', got '10')
+[2] Firewall
+  [OK] UFW active
+  [OK] Incoming policy deny
+[3] Accounts
+    student (uid=1000)
+    devops (uid=1001)
+[4] Nginx and TLS
+  [OK] Nginx active
+  [OK] Nginx configuration valid
+  [OK] Site enabled
+  [OK] No world-writable site files
+  [OK] Private key permissions
+  [OK] Certificate valid for 30 days
+Passed: 11; failed: 1
+AUDIT_BROKEN_EXIT=1
+Audit: devops-vm, 2026-12-14 08:48
+[1] SSH
+  [OK] Root login disabled
+  [OK] Password authentication disabled
+  [OK] SSH port is not 22
+  [OK] MaxAuthTries
+[2] Firewall
+  [OK] UFW active
+  [OK] Incoming policy deny
+[3] Accounts
+    student (uid=1000)
+    devops (uid=1001)
+[4] Nginx and TLS
+  [OK] Nginx active
+  [OK] Nginx configuration valid
+  [OK] Site enabled
+  [OK] No world-writable site files
+  [OK] Private key permissions
+  [OK] Certificate valid for 30 days
+Passed: 12; failed: 0
+AUDIT_RESTORED_EXIT=0
+Dec 14 08:43:44 devops-vm sshd[2093]: User root from 10.0.2.2 not allowed because not listed in AllowUsers
+Dec 14 08:43:44 devops-vm sshd[2093]: Connection reset by invalid user root 10.0.2.2 port 52525 [preauth]
+Dec 14 08:44:41 devops-vm sshd[3038]: User root from 10.0.2.2 not allowed because not listed in AllowUsers
+Dec 14 08:44:41 devops-vm sshd[3038]: Connection reset by invalid user root 10.0.2.2 port 49911 [preauth]
+Dec 14 08:48:42 devops-vm sshd[3685]: User root from 10.0.2.2 not allowed because not listed in AllowUsers
+Dec 14 08:48:42 devops-vm sshd[3685]: Connection reset by invalid user root 10.0.2.2 port 63046 [preauth]
+Dec 14 08:43:47 devops-vm kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:88:99:98:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.101 LEN=52 TOS=0x00 PREC=0x00 TTL=128 ID=54182 DF PROTO=TCP SPT=52529 DPT=8080 WINDOW=64240 RES=0x00 SYN URGP=0 
+Dec 14 08:44:41 devops-vm kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:88:99:98:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.101 LEN=52 TOS=0x00 PREC=0x00 TTL=128 ID=54183 DF PROTO=TCP SPT=49916 DPT=8080 WINDOW=64240 RES=0x00 SYN URGP=0 
+Dec 14 08:44:42 devops-vm kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:88:99:98:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.101 LEN=52 TOS=0x00 PREC=0x00 TTL=128 ID=54184 DF PROTO=TCP SPT=49916 DPT=8080 WINDOW=64240 RES=0x00 SYN URGP=0 
+Dec 14 08:48:45 devops-vm kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:88:99:98:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.101 LEN=52 TOS=0x00 PREC=0x00 TTL=128 ID=54210 DF PROTO=TCP SPT=63050 DPT=8080 WINDOW=64240 RES=0x00 SYN URGP=0 
+Dec 14 08:48:45 devops-vm kernel: [UFW BLOCK] IN=enp0s8 OUT= MAC=08:00:27:88:99:98:0a:00:27:00:00:0f:08:00 SRC=192.168.56.1 DST=192.168.56.101 LEN=52 TOS=0x00 PREC=0x00 TTL=128 ID=54211 DF PROTO=TCP SPT=63050 DPT=8080 WINDOW=64240 RES=0x00 SYN URGP=0 
+Connection to 127.0.0.1 closed.
+
+EXIT_CODE=0
