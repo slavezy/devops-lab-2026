@@ -1,0 +1,51 @@
+
+Audit: devops-vm, 2026-12-14 08:58
+[1] SSH
+  [OK] Root login disabled
+  [OK] Password authentication disabled
+  [OK] SSH port is not 22
+  [OK] MaxAuthTries
+[2] Firewall
+  [OK] UFW active
+  [OK] Incoming policy deny
+[3] Accounts
+    student (uid=1000)
+    devops (uid=1001)
+[4] Nginx and TLS
+  [OK] Nginx active
+  [OK] Nginx configuration valid
+  [OK] Site enabled
+  [OK] No world-writable site files
+  [OK] Private key permissions
+  [OK] Certificate valid for 30 days
+[5] Docker Compose
+  [OK] PostgreSQL healthy
+  [OK] App bound to loopback
+  [OK] .env permissions
+  [OK] App ready
+  [OK] Database not published
+Passed: 17; failed: 0
+AUDIT_EXIT=0
+Status: active
+
+     To                         Action      From
+     --                         ------      ----
+[ 1] 80/tcp                     ALLOW IN    Anywhere                   # HTTP
+[ 2] 443/tcp                    ALLOW IN    Anywhere                   # HTTPS
+[ 3] 2222/tcp                   LIMIT IN    Anywhere                   # SSH rate-limited
+[ 4] 80/tcp (v6)                ALLOW IN    Anywhere (v6)              # HTTP
+[ 5] 443/tcp (v6)               ALLOW IN    Anywhere (v6)              # HTTPS
+[ 6] 2222/tcp (v6)              LIMIT IN    Anywhere (v6)              # SSH rate-limited
+
+SERVICE  #   UID  PID   PPID  C   STIME  TTY  TIME      CMD
+app      1   999  8758  8733  0   08:57  ?    00:00:00  /usr/local/bin/python3.12 /usr/local/bin/gunicorn --bind 0.0.0.0:5000 --access-logfile - app:app
+app      1   999  8802  8758  0   08:57  ?    00:00:00  /usr/local/bin/python3.12 /usr/local/bin/gunicorn --bind 0.0.0.0:5000 --access-logfile - app:app
+db       1   70   8412  8390  0   08:56  ?    00:00:00  postgres
+db       1   70   8487  8412  0   08:56  ?    00:00:00  postgres: checkpointer
+db       1   70   8488  8412  0   08:56  ?    00:00:00  postgres: background writer
+db       1   70   8490  8412  0   08:56  ?    00:00:00  postgres: walwriter
+db       1   70   8491  8412  0   08:56  ?    00:00:00  postgres: autovacuum launcher
+db       1   70   8492  8412  0   08:56  ?    00:00:00  postgres: logical replication launcher
+Connection to 127.0.0.1 closed.
+
+EXIT_CODE=0

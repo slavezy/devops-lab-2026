@@ -1,0 +1,14 @@
+sending incremental file list
+created directory app
+./
+.dockerignore
+.env.example
+Dockerfile
+app.py
+docker-compose.yml
+requirements.txt
+
+sent 1,587 bytes  received 159 bytes  1,164.00 bytes/sec
+total size is 1,945  speedup is 1.11
+
+EXIT_CODE=0

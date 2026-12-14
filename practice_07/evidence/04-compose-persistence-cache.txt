@@ -1,0 +1,1407 @@
+
+#0 building with "default" instance using docker driver
+
+#1 [internal] load build definition from Dockerfile
+#1 transferring dockerfile: 305B done
+#1 DONE 0.1s
+
+#2 [internal] load metadata for docker.io/library/python:3.12-slim
+#2 DONE 0.8s
+
+#3 [internal] load .dockerignore
+#3 transferring context: 69B done
+#3 DONE 0.1s
+
+#4 [internal] load build context
+#4 transferring context: 1.01kB 0.0s done
+#4 DONE 0.1s
+
+#5 [1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#5 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.1s done
+#5 DONE 0.1s
+
+#6 [3/6] WORKDIR /app
+#6 CACHED
+
+#7 [4/6] COPY requirements.txt .
+#7 CACHED
+
+#8 [2/6] RUN useradd --system --no-create-home app
+#8 CACHED
+
+#9 [5/6] RUN pip install --no-cache-dir -r requirements.txt
+#9 CACHED
+
+#10 [6/6] COPY app.py .
+#10 DONE 0.1s
+
+#11 exporting to image
+#11 exporting layers 0.1s done
+#11 exporting manifest sha256:34c87b1960e7bb0700f9f7f6fde0d1c8a2b8e529edfe175e92b4f1be6b7f3636
+#11 exporting manifest sha256:34c87b1960e7bb0700f9f7f6fde0d1c8a2b8e529edfe175e92b4f1be6b7f3636 0.0s done
+#11 exporting config sha256:c4d437c84909877ec5edc94fb3ff40ad9e22c2bb47e3e9e9c619807a18c46f35 0.0s done
+#11 exporting attestation manifest sha256:6cadea26af2822445fb24f9ca5a1a550f6c5c26caae23a4d7f46d018ea5e816d 0.0s done
+#11 exporting manifest list sha256:50554c789da393ab8bd003f8528b0864de0fb4d60380e502d20816fd1273964e 0.0s done
+#11 naming to docker.io/library/devops-app:1.0
+#11 naming to docker.io/library/devops-app:1.0 done
+#11 unpacking to docker.io/library/devops-app:1.0 0.0s done
+#11 DONE 0.3s
+[?25l[0G[2K[+] up 0/1
+[2K [33m⠋[0m Image postgres:16-alpine Pulling                                         [34m0.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine Pulling                                         [34m0.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine Pulling                                         [34m0.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine Pulling                                         [34m0.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine Pulling                                         [34m0.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine Pulling                                         [34m0.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine Pulling                                         [34m0.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine Pulling                                         [34m1.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine Pulling                                         [34m1.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine Pulling                                         [34m1.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine Pulling                                         [34m1.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine Pulling                                         [34m1.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine Pulling                                         [34m1.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine Pulling                                         [34m1.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine Pulling                                         [34m1.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine Pulling                                         [34m2.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine Pulling                                         [34m2.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine Pulling                                         [34m2.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine Pulling                                         [34m2.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine Pulling                                         [34m2.4s[0m
+[?25h[?25l[2A[0G[2K[+] up 0/11
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[0m] Pulling                            [34m2.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀[0m] Pulling                            [34m2.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿[0m] Pulling                            [34m2.7s[0m
+[?25h[?25l[2A[0G[2K[+] up 2/11
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⠀⠀⠀⠀⠀⠀⠀⠀⣿[0m] Pulling                            [34m2.8s[0m
+[?25h[?25l[2A[0G[2K[+] up 3/11
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⠀⠀⠀⣿⠀⠀⠀⠀⣿[0m] Pulling                            [34m2.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⠀⣿⠀⣿⠀⠀⠀⠀⣿[0m] Pulling                            [34m3.0s[0m
+[?25h[?25l[2A[0G[2K[+] up 4/11
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⠀⣿⠀⣿⠀⠀⠀⠀⣿[0m] Pulling                            [34m3.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣀⣿⠀⣿⠀⠀⠀⠀⣿[0m] Pulling                            [34m3.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣶⣿⠀⣿⠀⠀⠀⠀⣿[0m] Pulling                            [34m3.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⠀⣿⠀⠀⠀⠀⣿[0m] Pulling                            [34m3.4s[0m
+[?25h[?25l[2A[0G[2K[+] up 6/11
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⠀⣿⠀⠀⣿⠀⣿[0m] Pulling                            [34m3.5s[0m
+[?25h[?25l[2A[0G[2K[+] up 5/11
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⠀⣿⠀⠀⣿⠀⣿[0m] Pulling                            [34m3.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⠀⣿⣿⠀⣿⠀⣿[0m] Pulling                            [34m3.7s[0m
+[?25h[?25l[2A[0G[2K[+] up 7/11
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⠀⣿⣿⠀⣿⣿⣿[0m] Pulling                            [34m3.8s[0m
+[?25h[?25l[2A[0G[2K[+] up 8/11
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⠀⣿⣿⠀⣿⣿⣿[0m] Pulling                            [34m3.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⠀⣿⣿⠀⣿⣿⣿[0m] Pulling                            [34m4.0s[0m
+[?25h[?25l[2A[0G[2K[+] up 9/11
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⡀⣿⣿⣿⣿⣿⣿[0m] 21.71MB / 118.1MB Pulling          [34m4.1s[0m
+[?25h[?25l[2A[0G[2K[+] up 8/11
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⡀⣿⣿⣿⣿⣿⣿[0m] Pulling                            [34m4.2s[0m
+[?25h[?25l[2A[0G[2K[+] up 9/12
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⡀⣿⣿⣿⣿⣿⣿⣿[0m]  26.5MB / 118.7MB Pulling         [34m4.3s[0m
+[?25h[?25l[2A[0G[2K[+] up 11/13
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿[0m] 29.21MB / 118.7MB Pulling        [34m4.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⡀⣿⣿⣿⣿⣿⣿⣿⣿[0m] 31.74MB / 118.7MB Pulling        [34m4.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿[0m] 34.89MB / 118.7MB Pulling        [34m4.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿[0m] 35.94MB / 118.7MB Pulling        [34m4.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿[0m] 39.08MB / 118.7MB Pulling        [34m4.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿[0m] 42.23MB / 118.7MB Pulling        [34m4.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿[0m] 44.32MB / 118.7MB Pulling        [34m5.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⣀⣿⣿⣿⣿⣿⣿⣿⣿[0m] 47.47MB / 118.7MB Pulling        [34m5.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿[0m] 50.62MB / 118.7MB Pulling        [34m5.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿[0m] 53.76MB / 118.7MB Pulling        [34m5.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿[0m] 57.24MB / 118.7MB Pulling        [34m5.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⣄⣿⣿⣿⣿⣿⣿⣿⣿[0m] 60.05MB / 118.7MB Pulling        [34m5.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿[0m]  63.2MB / 118.7MB Pulling        [34m5.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿[0m] 66.34MB / 118.7MB Pulling        [34m5.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿[0m] 68.44MB / 118.7MB Pulling        [34m5.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿[0m] 71.59MB / 118.7MB Pulling        [34m5.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⣤⣿⣿⣿⣿⣿⣿⣿⣿[0m] 74.73MB / 118.7MB Pulling        [34m6.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿[0m] 77.88MB / 118.7MB Pulling        [34m6.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿[0m] 81.02MB / 118.7MB Pulling        [34m6.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿[0m] 84.17MB / 118.7MB Pulling        [34m6.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿[0m] 86.27MB / 118.7MB Pulling        [34m6.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⣦⣿⣿⣿⣿⣿⣿⣿⣿[0m]  88.7MB / 118.7MB Pulling        [34m6.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿[0m] 91.51MB / 118.7MB Pulling        [34m6.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿[0m] 93.61MB / 118.7MB Pulling        [34m6.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿[0m] 96.75MB / 118.7MB Pulling        [34m6.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿[0m] 98.85MB / 118.7MB Pulling        [34m6.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⣶⣿⣿⣿⣿⣿⣿⣿⣿[0m]   102MB / 118.7MB Pulling        [34m7.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿[0m] 105.1MB / 118.7MB Pulling        [34m7.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿[0m] 107.2MB / 118.7MB Pulling        [34m7.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿[0m] 110.4MB / 118.7MB Pulling        [34m7.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿[0m] 113.6MB / 118.7MB Pulling        [34m7.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿[0m] 117.3MB / 118.7MB Pulling        [34m7.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⣷⣿⣿⣿⣿⣿⣿⣿⣿[0m] 117.3MB / 118.7MB Pulling        [34m7.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m7.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m7.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m7.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m8.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling        [34m9.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m10.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.5s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠦[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.6s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠧[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.7s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠇[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.8s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠏[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m11.9s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠋[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m12.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m12.1s[0m
+[?25h[?25l[2A[0G[2K[+] up 12/13
+[2K [33m⠹[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m12.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Image postgres:16-alpine [[32m⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿[0m] 118.7MB / 118.7MB Pulling       [34m12.3s[0m
+[?25h[?25l[2A[0G[2K[+] up 13/13
+[2K [32m✔[0m Image postgres:16-alpine [32mPulled[0m                                         [34m12.4s[0m
+[?25h[?25l[2A[0G[2K[+] up 14/15
+
+[2K [33m⠋[0m Network app_backend      Creating                                        [34m0.1s[0m
+[2K [32m✔[0m Volume app_db_data       [32mCreated[0m                                         [34m0.0s[0m
+[?25h[?25l[4A[0G[2K[+] up 15/16
+
+[2K [32m✔[0m Network app_backend      [32mCreated[0m                                         [34m0.1s[0m
+
+[2K [33m⠙[0m Container app-db-1       Creating                                        [34m0.2s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Creating                                        [34m0.2s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Creating                                        [34m0.3s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠼[0m Container app-db-1       Creating                                        [34m0.4s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠴[0m Container app-db-1       Creating                                        [34m0.5s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠦[0m Container app-db-1       Creating                                        [34m0.6s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠧[0m Container app-db-1       Creating                                        [34m0.7s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠧[0m Container app-db-1       Creating                                        [34m0.8s[0m
+[?25h[?25l[5A[0G[2K[+] up 16/17
+
+
+
+[2K [32m✔[0m Container app-db-1       [32mCreated[0m                                         [34m0.9s[0m
+[2K [33m⠋[0m Container app-app-1      Creating                                        [34m0.0s[0m
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠏[0m Container app-db-1       Starting                                        [34m1.0s[0m
+[2K [32m✔[0m Container app-app-1      [32mCreated[0m                                         [34m0.1s[0m
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠙[0m Container app-db-1       Starting                                        [34m1.1s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Starting                                        [34m1.2s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠸[0m Container app-db-1       Starting                                        [34m1.3s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠸[0m Container app-db-1       Waiting                                         [34m1.4s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠴[0m Container app-db-1       Waiting                                         [34m1.5s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠦[0m Container app-db-1       Waiting                                         [34m1.6s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠧[0m Container app-db-1       Waiting                                         [34m1.7s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠧[0m Container app-db-1       Waiting                                         [34m1.8s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠇[0m Container app-db-1       Waiting                                         [34m1.9s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠋[0m Container app-db-1       Waiting                                         [34m2.0s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠙[0m Container app-db-1       Waiting                                         [34m2.1s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Waiting                                         [34m2.2s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Waiting                                         [34m2.3s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠸[0m Container app-db-1       Waiting                                         [34m2.4s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠴[0m Container app-db-1       Waiting                                         [34m2.5s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠦[0m Container app-db-1       Waiting                                         [34m2.6s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠦[0m Container app-db-1       Waiting                                         [34m2.7s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠧[0m Container app-db-1       Waiting                                         [34m2.8s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠏[0m Container app-db-1       Waiting                                         [34m2.9s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠋[0m Container app-db-1       Waiting                                         [34m3.0s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠙[0m Container app-db-1       Waiting                                         [34m3.1s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Waiting                                         [34m3.2s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Waiting                                         [34m3.3s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠸[0m Container app-db-1       Waiting                                         [34m3.4s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠼[0m Container app-db-1       Waiting                                         [34m3.5s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠴[0m Container app-db-1       Waiting                                         [34m3.6s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠧[0m Container app-db-1       Waiting                                         [34m3.7s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠧[0m Container app-db-1       Waiting                                         [34m3.8s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠏[0m Container app-db-1       Waiting                                         [34m3.9s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠋[0m Container app-db-1       Waiting                                         [34m4.0s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠙[0m Container app-db-1       Waiting                                         [34m4.1s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Waiting                                         [34m4.2s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠸[0m Container app-db-1       Waiting                                         [34m4.3s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠼[0m Container app-db-1       Waiting                                         [34m4.4s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠼[0m Container app-db-1       Waiting                                         [34m4.5s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠦[0m Container app-db-1       Waiting                                         [34m4.6s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠧[0m Container app-db-1       Waiting                                         [34m4.7s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠇[0m Container app-db-1       Waiting                                         [34m4.8s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠏[0m Container app-db-1       Waiting                                         [34m4.9s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠋[0m Container app-db-1       Waiting                                         [34m5.0s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Waiting                                         [34m5.3s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠸[0m Container app-db-1       Waiting                                         [34m5.3s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠇[0m Container app-db-1       Waiting                                         [34m5.9s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠏[0m Container app-db-1       Waiting                                         [34m5.9s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠏[0m Container app-db-1       Waiting                                         [34m6.0s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠹[0m Container app-db-1       Waiting                                         [34m6.2s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠸[0m Container app-db-1       Waiting                                         [34m6.4s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠼[0m Container app-db-1       Waiting                                         [34m6.4s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠴[0m Container app-db-1       Waiting                                         [34m6.5s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠴[0m Container app-db-1       Waiting                                         [34m6.6s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠦[0m Container app-db-1       Waiting                                         [34m6.7s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠦[0m Container app-db-1       Waiting                                         [34m7.7s[0m
+
+[?25h[?25l[6A[0G
+
+
+
+[2K [32m✔[0m Container app-db-1       [32mHealthy[0m                                         [34m7.7s[0m
+[2K [33m⠇[0m Container app-app-1      Starting                                        [34m6.8s[0m
+[?25h[?25l[6A[0G
+
+
+
+
+[2K [33m⠏[0m Container app-app-1      Starting                                        [34m6.9s[0m
+[?25h[?25l[6A[0G
+
+
+
+
+[2K [33m⠋[0m Container app-app-1      Starting                                        [34m7.0s[0m
+[?25h[?25l[6A[0G
+
+
+
+
+[2K [33m⠙[0m Container app-app-1      Starting                                        [34m7.1s[0m
+[?25h[?25l[6A[0G
+
+
+
+
+[2K [33m⠹[0m Container app-app-1      Starting                                        [34m7.2s[0m
+[?25h[?25l[6A[0G
+
+
+
+
+[2K [33m⠸[0m Container app-app-1      Starting                                        [34m7.3s[0m
+[?25h[?25l[6A[0G[2K[+] up 15/17
+
+
+
+[2K [33m⠸[0m Container app-db-1       Waiting                                         [34m8.3s[0m
+[2K [33m⠼[0m Container app-app-1      Waiting                                         [34m7.5s[0m
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠼[0m Container app-db-1       Waiting                                         [34m8.4s[0m
+[2K [33m⠴[0m Container app-app-1      Waiting                                         [34m7.5s[0m
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠼[0m Container app-db-1       Waiting                                         [34m8.5s[0m
+[2K [33m⠦[0m Container app-app-1      Waiting                                         [34m7.6s[0m
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠴[0m Container app-db-1       Waiting                                         [34m8.6s[0m
+[2K [33m⠧[0m Container app-app-1      Waiting                                         [34m7.7s[0m
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠦[0m Container app-db-1       Waiting                                         [34m8.7s[0m
+[2K [33m⠇[0m Container app-app-1      Waiting                                         [34m7.8s[0m
+[?25h[?25l[6A[0G
+
+
+
+[2K [33m⠸[0m Container app-db-1       Waiting                                         [34m9.3s[0m
+[2K [33m⠼[0m Container app-app-1      Waiting                                         [34m8.4s[0m
+[?25h[?25l[6A[0G[2K[+] up 17/17
+
+
+
+[2K [32m✔[0m Container app-db-1       [32mHealthy[0m                                         [34m9.3s[0m
+[2K [32m✔[0m Container app-app-1      [32mHealthy[0m                                         [34m8.4s[0m
+[?25hNAME        IMAGE                COMMAND                  SERVICE   CREATED         STATUS                   PORTS
+app-app-1   devops-app:1.0       "gunicorn --bind 0.0…"   app       9 seconds ago   Up 1 second              127.0.0.1:5000->5000/tcp
+app-db-1    postgres:16-alpine   "docker-entrypoint.s…"   db        9 seconds ago   Up 8 seconds (healthy)   5432/tcp
+172.18.0.2      db
+Hello from Docker, Asakov! Visits: 1
+Hello from Docker, Asakov! Visits: 2
+Hello from Docker, Asakov! Visits: 3
+ count 
+-------
+     3
+(1 row)
+
+BEFORE_DOWN
+Hello from Docker, Asakov! Visits: 4
+[?25l[0G[2K[+] down 0/1
+[2K [33m⠋[0m Container app-app-1 Stopping                                             [34m0.0s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Container app-app-1 Stopping                                             [34m0.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Container app-app-1 Stopping                                             [34m0.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Container app-app-1 Stopping                                             [34m0.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Container app-app-1 Stopping                                             [34m0.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Container app-app-1 Removing                                             [34m0.5s[0m
+[?25h[?25l[2A[0G[2K[+] down 1/2
+[2K [32m✔[0m Container app-app-1 [32mRemoved[0m                                              [34m0.5s[0m
+[2K [33m⠋[0m Container app-db-1  Stopping                                             [34m0.1s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠙[0m Container app-db-1  Stopping                                             [34m0.2s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠹[0m Container app-db-1  Stopping                                             [34m0.3s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠸[0m Container app-db-1  Removing                                             [34m0.4s[0m
+[?25h[?25l[3A[0G[2K[+] down 2/3
+
+[2K [32m✔[0m Container app-db-1  [32mRemoved[0m                                              [34m0.4s[0m
+[2K [33m⠋[0m Network app_backend Removing                                             [34m0.1s[0m
+[?25h[?25l[4A[0G[2K[+] down 3/3
+
+
+[2K [32m✔[0m Network app_backend [32mRemoved[0m                                              [34m0.2s[0m
+[?25hDRIVER    VOLUME NAME
+local     app_db_data
+[?25l[0G[2K[+] up 0/1
+[2K [33m⠋[0m Network app_backend Creating                                             [34m0.1s[0m
+[?25h[?25l[2A[0G[2K[+] up 1/2
+[2K [32m✔[0m Network app_backend [32mCreated[0m                                              [34m0.1s[0m
+[2K [33m⠋[0m Container app-db-1  Creating                                             [34m0.0s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠙[0m Container app-db-1  Creating                                             [34m0.1s[0m
+[?25h[?25l[3A[0G[2K[+] up 2/3
+
+[2K [32m✔[0m Container app-db-1  [32mCreated[0m                                              [34m0.2s[0m
+[2K [33m⠋[0m Container app-app-1 Creating                                             [34m0.1s[0m
+[?25h[?25l[4A[0G
+
+[2K [33m⠸[0m Container app-db-1  Starting                                             [34m0.3s[0m
+[2K [32m✔[0m Container app-app-1 [32mCreated[0m                                              [34m0.1s[0m
+[?25h[?25l[4A[0G
+
+[2K [33m⠼[0m Container app-db-1  Starting                                             [34m0.4s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠴[0m Container app-db-1  Starting                                             [34m0.5s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠦[0m Container app-db-1  Waiting                                              [34m0.6s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m0.7s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠇[0m Container app-db-1  Waiting                                              [34m0.9s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m0.9s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m1.0s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m1.1s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠹[0m Container app-db-1  Waiting                                              [34m1.2s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠇[0m Container app-db-1  Waiting                                              [34m1.8s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m2.7s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠇[0m Container app-db-1  Waiting                                              [34m2.8s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m2.9s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m3.0s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m4.0s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m4.1s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m5.1s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠹[0m Container app-db-1  Waiting                                              [34m5.3s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠼[0m Container app-db-1  Waiting                                              [34m5.4s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠴[0m Container app-db-1  Waiting                                              [34m5.5s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m6.2s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠹[0m Container app-db-1  Waiting                                              [34m6.2s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠸[0m Container app-db-1  Waiting                                              [34m6.3s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠼[0m Container app-db-1  Waiting                                              [34m6.4s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m7.2s[0m
+
+[?25h[?25l[4A[0G
+
+[2K [32m✔[0m Container app-db-1  [32mHealthy[0m                                              [34m7.2s[0m
+[2K [33m⠋[0m Container app-app-1 Starting                                             [34m7.1s[0m
+[?25h[?25l[4A[0G
+
+
+[2K [33m⠙[0m Container app-app-1 Starting                                             [34m7.2s[0m
+[?25h[?25l[4A[0G
+
+
+[2K [33m⠹[0m Container app-app-1 Starting                                             [34m7.3s[0m
+[?25h[?25l[4A[0G
+
+
+[2K [33m⠸[0m Container app-app-1 Starting                                             [34m7.4s[0m
+[?25h[?25l[4A[0G
+
+
+[2K [33m⠼[0m Container app-app-1 Starting                                             [34m7.5s[0m
+[?25h[?25l[4A[0G[2K[+] up 1/3
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m7.7s[0m
+[2K [33m⠴[0m Container app-app-1 Waiting                                              [34m7.6s[0m
+[?25h[?25l[4A[0G
+
+[2K [33m⠇[0m Container app-db-1  Waiting                                              [34m7.8s[0m
+[2K [33m⠦[0m Container app-app-1 Waiting                                              [34m7.7s[0m
+[?25h[?25l[4A[0G
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m7.9s[0m
+[2K [33m⠧[0m Container app-app-1 Waiting                                              [34m7.8s[0m
+[?25h[?25l[4A[0G
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m8.0s[0m
+[2K [33m⠇[0m Container app-app-1 Waiting                                              [34m7.9s[0m
+[?25h[?25l[4A[0G
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m8.1s[0m
+[2K [33m⠏[0m Container app-app-1 Waiting                                              [34m8.0s[0m
+[?25h[?25l[4A[0G[2K[+] up 3/3
+
+[2K [32m✔[0m Container app-db-1  [32mHealthy[0m                                              [34m8.2s[0m
+[2K [32m✔[0m Container app-app-1 [32mHealthy[0m                                              [34m8.0s[0m
+[?25hAFTER_DOWN
+Hello from Docker, Asakov! Visits: 5
+[?25l[0G[2K[+] down 0/1
+[2K [33m⠋[0m Container app-app-1 Stopping                                             [34m0.1s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠙[0m Container app-app-1 Stopping                                             [34m0.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Container app-app-1 Stopping                                             [34m0.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Container app-app-1 Stopping                                             [34m0.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Container app-app-1 Removing                                             [34m0.5s[0m
+[?25h[?25l[2A[0G[2K[+] down 1/2
+[2K [32m✔[0m Container app-app-1 [32mRemoved[0m                                              [34m0.5s[0m
+[2K [33m⠋[0m Container app-db-1  Stopping                                             [34m0.1s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠙[0m Container app-db-1  Stopping                                             [34m0.2s[0m
+[?25h[?25l[3A[0G[2K[+] down 2/4
+
+[2K [32m✔[0m Container app-db-1  [32mRemoved[0m                                              [34m0.3s[0m
+[2K [33m⠋[0m Volume app_db_data  Removing                                             [34m0.0s[0m
+[2K [33m⠋[0m Network app_backend Removing                                             [34m0.0s[0m
+[?25h[?25l[5A[0G[2K[+] down 3/4
+
+
+[2K [32m✔[0m Volume app_db_data  [32mRemoved[0m                                              [34m0.1s[0m
+[2K [33m⠙[0m Network app_backend Removing                                             [34m0.1s[0m
+[?25h[?25l[5A[0G[2K[+] down 4/4
+
+
+
+[2K [32m✔[0m Network app_backend [32mRemoved[0m                                              [34m0.1s[0m
+[?25h[?25l[0G[2K[+] up 1/2
+[2K [33m⠋[0m Network app_backend Creating                                             [34m0.1s[0m
+[2K [32m✔[0m Volume app_db_data  [32mCreated[0m                                              [34m0.0s[0m
+[?25h[?25l[3A[0G[2K[+] up 2/3
+[2K [32m✔[0m Network app_backend [32mCreated[0m                                              [34m0.1s[0m
+
+[2K [33m⠋[0m Container app-db-1  Creating                                             [34m0.1s[0m
+[?25h[?25l[4A[0G[2K[+] up 3/4
+
+
+[2K [32m✔[0m Container app-db-1  [32mCreated[0m                                              [34m0.1s[0m
+[2K [33m⠋[0m Container app-app-1 Creating                                             [34m0.1s[0m
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠹[0m Container app-db-1  Starting                                             [34m0.3s[0m
+[2K [32m✔[0m Container app-app-1 [32mCreated[0m                                              [34m0.1s[0m
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠸[0m Container app-db-1  Starting                                             [34m0.4s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠼[0m Container app-db-1  Starting                                             [34m0.5s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠴[0m Container app-db-1  Starting                                             [34m0.6s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠦[0m Container app-db-1  Waiting                                              [34m0.7s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m0.8s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠇[0m Container app-db-1  Waiting                                              [34m0.9s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m1.0s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m1.1s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m1.2s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠸[0m Container app-db-1  Waiting                                              [34m1.3s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠸[0m Container app-db-1  Waiting                                              [34m1.4s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠼[0m Container app-db-1  Waiting                                              [34m1.5s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠴[0m Container app-db-1  Waiting                                              [34m1.6s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠦[0m Container app-db-1  Waiting                                              [34m1.7s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m1.8s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m1.9s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m2.0s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m2.1s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m2.2s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠹[0m Container app-db-1  Waiting                                              [34m2.3s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠸[0m Container app-db-1  Waiting                                              [34m2.4s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠼[0m Container app-db-1  Waiting                                              [34m2.5s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠴[0m Container app-db-1  Waiting                                              [34m2.6s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠦[0m Container app-db-1  Waiting                                              [34m2.7s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m2.8s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m2.9s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m3.0s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m3.1s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m3.2s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠹[0m Container app-db-1  Waiting                                              [34m3.3s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠸[0m Container app-db-1  Waiting                                              [34m3.4s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠼[0m Container app-db-1  Waiting                                              [34m3.5s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠴[0m Container app-db-1  Waiting                                              [34m3.6s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠦[0m Container app-db-1  Waiting                                              [34m3.7s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m3.8s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠇[0m Container app-db-1  Waiting                                              [34m3.9s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m4.0s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m4.1s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m4.2s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠹[0m Container app-db-1  Waiting                                              [34m4.3s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠸[0m Container app-db-1  Waiting                                              [34m4.4s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠼[0m Container app-db-1  Waiting                                              [34m4.5s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠴[0m Container app-db-1  Waiting                                              [34m4.6s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m4.7s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m4.8s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠇[0m Container app-db-1  Waiting                                              [34m4.9s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠦[0m Container app-db-1  Waiting                                              [34m5.7s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠧[0m Container app-db-1  Waiting                                              [34m5.8s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠇[0m Container app-db-1  Waiting                                              [34m5.9s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m6.0s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠹[0m Container app-db-1  Waiting                                              [34m6.3s[0m
+
+[?25h[?25l[5A[0G
+
+
+[2K [32m✔[0m Container app-db-1  [32mHealthy[0m                                              [34m6.3s[0m
+[2K [33m⠹[0m Container app-app-1 Starting                                             [34m6.3s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠸[0m Container app-app-1 Starting                                             [34m6.4s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠼[0m Container app-app-1 Starting                                             [34m6.5s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠴[0m Container app-app-1 Starting                                             [34m6.6s[0m
+[?25h[?25l[5A[0G
+
+
+
+[2K [33m⠦[0m Container app-app-1 Starting                                             [34m6.7s[0m
+[?25h[?25l[5A[0G[2K[+] up 2/4
+
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m6.9s[0m
+[2K [33m⠧[0m Container app-app-1 Waiting                                              [34m6.8s[0m
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠏[0m Container app-db-1  Waiting                                              [34m7.0s[0m
+[2K [33m⠇[0m Container app-app-1 Waiting                                              [34m6.9s[0m
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠋[0m Container app-db-1  Waiting                                              [34m7.1s[0m
+[2K [33m⠏[0m Container app-app-1 Waiting                                              [34m7.0s[0m
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠙[0m Container app-db-1  Waiting                                              [34m7.2s[0m
+[2K [33m⠋[0m Container app-app-1 Waiting                                              [34m7.1s[0m
+[?25h[?25l[5A[0G
+
+
+[2K [33m⠸[0m Container app-db-1  Waiting                                              [34m7.3s[0m
+[2K [33m⠹[0m Container app-app-1 Waiting                                              [34m7.2s[0m
+[?25h[?25l[5A[0G[2K[+] up 3/4
+
+
+[2K [33m⠸[0m Container app-db-1  Waiting                                              [34m7.4s[0m
+[2K [32m✔[0m Container app-app-1 [32mHealthy[0m                                              [34m7.2s[0m
+[?25h[?25l[5A[0G[2K[+] up 4/4
+
+
+[2K [32m✔[0m Container app-db-1  [32mHealthy[0m                                              [34m7.4s[0m
+
+[?25hAFTER_DOWN_V
+Hello from Docker, Asakov! Visits: 1
+[36mapp-1  | [0m[2026-12-14 05:57:02 +0000] [1] [INFO] Starting gunicorn 22.0.0
+[33mdb-1   | [0mPostgreSQL init process complete; ready for start up.
+[33mdb-1   | [0m
+[33mdb-1   | [0m2026-12-14 05:56:59.930 UTC [1] LOG:  starting PostgreSQL 16.16 on x86_64-pc-linux-musl, compiled by gcc (Alpine 15.2.0) 15.2.0, 64-bit
+[33mdb-1   | [0m2026-12-14 05:56:59.931 UTC [1] LOG:  listening on IPv4 address "0.0.0.0", port 5432
+[33mdb-1   | [0m2026-12-14 05:56:59.931 UTC [1] LOG:  listening on IPv6 address "::", port 5432
+[33mdb-1   | [0m2026-12-14 05:56:59.940 UTC [1] LOG:  listening on Unix socket "/run/postgresql/.s.PGSQL.5432"
+[33mdb-1   | [0m2026-12-14 05:56:59.953 UTC [56] LOG:  database system was shut down at 2026-12-14 05:56:59 UTC
+[33mdb-1   | [0m2026-12-14 05:56:59.976 UTC [1] LOG:  database system is ready to accept connections
+[36mapp-1  | [0m[2026-12-14 05:57:02 +0000] [1] [INFO] Listening at: http://0.0.0.0:5000 (1)
+[36mapp-1  | [0m[2026-12-14 05:57:02 +0000] [1] [INFO] Using worker: sync
+[36mapp-1  | [0m[2026-12-14 05:57:02 +0000] [7] [INFO] Booting worker with pid: 7
+[36mapp-1  | [0m172.18.0.1 - - [14/Dec/2026:05:57:02 +0000] "GET / HTTP/1.1" 200 37 "-" "curl/8.5.0"
+127.0.0.1:5000
+600 .env
+Hello from Docker, Asakov! Visits: 2
+ok
+HTTP/1.1 200 OK
+[1mServer[0m: nginx/1.24.0 (Ubuntu)
+[1mDate[0m: Mon, 14 Dec 2026 05:57:03 GMT
+[1mContent-Type[0m: text/html
+[1mContent-Length[0m: 384
+[1mLast-Modified[0m: Mon, 14 Dec 2026 05:53:29 GMT
+[1mConnection[0m: keep-alive
+[1mETag[0m: "6b1f8459-180"
+[1mAccept-Ranges[0m: bytes
+
+[?25l[0G[2K[+] stop 0/1
+[2K [33m⠙[0m Container app-app-1 Stopping                                             [34m0.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠹[0m Container app-app-1 Stopping                                             [34m0.2s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠸[0m Container app-app-1 Stopping                                             [34m0.3s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠼[0m Container app-app-1 Stopping                                             [34m0.4s[0m
+[?25h[?25l[2A[0G
+[2K [33m⠴[0m Container app-app-1 Stopping                                             [34m0.5s[0m
+[?25h[?25l[2A[0G[2K[+] stop 1/1
+[2K [32m✔[0m Container app-app-1 [32mStopped[0m                                              [34m0.6s[0m
+[?25hHTTP/1.1 502 Bad Gateway
+[1mServer[0m: nginx/1.24.0 (Ubuntu)
+[1mDate[0m: Mon, 14 Dec 2026 05:57:03 GMT
+[1mContent-Type[0m: text/html
+[1mContent-Length[0m: 166
+[1mConnection[0m: keep-alive
+
+2026/12/14 08:50:05 [error] 3028#3028: *14 "/var/www/devops-site/index.html" is forbidden (13: Permission denied), client: 127.0.0.1, server: devops.local, request: "GET / HTTP/1.1", host: "devops.local"
+2026/12/14 08:50:06 [error] 3028#3028: *15 "/var/www/devops-site/index.html" is forbidden (13: Permission denied), client: 127.0.0.1, server: devops.local, request: "GET / HTTP/1.1", host: "devops.local"
+2026/12/14 08:57:03 [error] 6460#6460: *7 connect() failed (111: Connection refused) while connecting to upstream, client: 127.0.0.1, server: devops.local, request: "HEAD /app/ HTTP/1.1", upstream: "http://127.0.0.1:5000/", host: "devops.local"
+[?25l[0G[2K[+] start 1/2
+[2K [32m✔[0m Container app-db-1  [32mHealthy[0m                                              [34m0.0s[0m
+[2K [33m⠋[0m Container app-app-1 Starting                                             [34m0.1s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠙[0m Container app-app-1 Starting                                             [34m0.2s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠹[0m Container app-app-1 Starting                                             [34m0.3s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠸[0m Container app-app-1 Starting                                             [34m0.4s[0m
+[?25h[?25l[3A[0G
+
+[2K [33m⠼[0m Container app-app-1 Starting                                             [34m0.5s[0m
+[?25h[?25l[3A[0G[2K[+] start 2/2
+
+[2K [32m✔[0m Container app-app-1 [32mStarted[0m                                              [34m0.5s[0m
+[?25hcurl: (56) Recv failure: Connection reset by peer
+ok
+Audit: devops-vm, 2026-12-14 08:57
+[1] SSH
+  [OK] Root login disabled
+  [OK] Password authentication disabled
+  [OK] SSH port is not 22
+  [OK] MaxAuthTries
+[2] Firewall
+  [OK] UFW active
+  [OK] Incoming policy deny
+[3] Accounts
+    student (uid=1000)
+    devops (uid=1001)
+[4] Nginx and TLS
+  [OK] Nginx active
+  [OK] Nginx configuration valid
+  [OK] Site enabled
+  [OK] No world-writable site files
+  [OK] Private key permissions
+  [OK] Certificate valid for 30 days
+[5] Docker Compose
+  [OK] PostgreSQL healthy
+  [OK] App bound to loopback
+  [OK] .env permissions
+  [OK] App ready
+  [OK] Database not published
+Passed: 17; failed: 0
+Connection to 127.0.0.1 closed.
+
+EXIT_CODE=0

@@ -77,7 +77,7 @@ sudo nginx -t && sudo systemctl reload nginx
 `DEPLOY_CA`, `DEPLOY_SSH` позволяют задать сертификат и SSH-конфигурацию.
 
 ## 9. Docker и приложения
-Docker Engine установлен из официального apt-репозитория Docker; Compose v2 plugin.
+Docker Engine 29.10.2 установлен из официального apt-репозитория Docker; плагин Compose 5.8.1 (docker compose).
 ПР7: ~/app, python:3.12-slim, postgres:16-alpine, сеть backend, том db_data,
 порт 127.0.0.1:5000, Nginx /app/ удаляет префикс перед проксированием.
 КР2: ~/kr2, python:3.12-slim, redis:7-alpine, сеть backend, том redis_data,

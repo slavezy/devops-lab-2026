@@ -1,0 +1,7 @@
+Temporary mapping 5001:5000 (no UFW rule for 5001)
+ok
+  % Total    % Received % Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+  0     0    0     0    0     0      0      0 --:--:-- --:--:-- --:--:--     0100     3  100     3    0     0    126      0 --:--:-- --:--:-- --:--:--   150
+
+EXIT_CODE=0
