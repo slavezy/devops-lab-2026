@@ -14,10 +14,14 @@ fi
 [[ -z "$(git -C "$ROOT" status --porcelain)" ]] || {
     echo "Commit changes before deploying" >&2; exit 1;
 }
-rsync -avz --delete --chmod=D755,F644 "${dry[@]}" \
+if ! rsync -avz --delete --chmod=D755,F644 "${dry[@]}" \
     -e "${DEPLOY_SSH:-ssh -o BatchMode=yes -o ConnectTimeout=5}" \
-    "$ROOT/site/" "$REMOTE:$REMOTE_DIR/"
+    "$ROOT/site/" "$REMOTE:$REMOTE_DIR/"; then
+    echo "File delivery failed" >&2; exit 1
+fi
 [[ ${#dry[@]} -eq 0 ]] || exit 0
-curl --fail --silent --show-error --connect-timeout 5 --max-time 15 \
-    --cacert "$CA_CERT" "$SITE_URL" >/dev/null
+if ! curl --fail --silent --show-error --connect-timeout 5 --max-time 15 \
+    --cacert "$CA_CERT" "$SITE_URL" >/dev/null; then
+    echo "HTTPS verification failed" >&2; exit 1
+fi
 echo "Deployed $(git -C "$ROOT" rev-parse --short HEAD)"
